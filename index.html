@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tobi's Craft & Gift Hub | Luxury Bouquets, Balloons & Treat Boxes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="hero-badge">Handcrafted Surprises & Luxury Gifting</span>
+    <h1>Tobi's Craft & Gift Hub</h1>
+    <p>Thoughtfully curated Money Bouquets, Satin & Fresh Flower Bouquets, Custom Bobo Balloons & Luxury Treat Boxes for every celebration.</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Our Signature Gift Collections</h2>
+    <p class="section-subtitle">Select a package below to customize your colors, note card, and delivery date via WhatsApp.</p>
+
+    <div class="grid">
+      <!-- Card 1: Money Bouquet -->
+      <article class="card">
+        <div>
+          <img src="images/money-bouquet.jpg" alt="Luxury Money Bouquet" class="card-img">
+          <span class="card-tag">Bestseller</span>
+          <h3>Luxury Money Bouquet</h3>
+          <p>Crisp Naira notes arranged into an elegant rose-style bouquet with luxury wrapping paper, satin ribbon, and a custom message card.</p>
+        </div>
+        <div>
+          <div class="price">From ₦25,000 + Cash Value</div>
+          <button type="button" class="btn-whatsapp" onclick="orderOnWhatsApp('Luxury Money Bouquet')">Order on WhatsApp</button>
+        </div>
+      </article>
+
+      <!-- Card 2: Flower Bouquet -->
+      <article class="card">
+        <div>
+          <img src="images/flower-bouquet.jpg" alt="White Rose Bouquet" class="card-img">
+          <span class="card-tag">Romantic & Classic</span>
+          <h3>Satin & Fresh Flower Bouquet</h3>
+          <p>Handcrafted eternal satin roses or fresh blooms wrapped in blush & gold Korean paper—perfect for birthdays, anniversaries, and proposals.</p>
+        </div>
+        <div>
+          <div class="price">From ₦18,000</div>
+          <button type="button" class="btn-whatsapp" onclick="orderOnWhatsApp('Satin & Fresh Flower Bouquet')">Order on WhatsApp</button>
+        </div>
+      </article>
+
+      <!-- Card 3: Custom Bobo Balloon -->
+      <article class="card">
+        <div>
+          <img src="images/bobo-balloon.jpg" alt="Custom Bobo Balloon Hamper" class="card-img">
+          <span class="card-tag">Custom Vinyl Print</span>
+          <h3>Personalized Bobo Balloon</h3>
+          <p>Crystal-clear 24-inch bobo balloon filled with mini balloons, feathers, or LED fairy lights, customized with your celebrant's name and message.</p>
+        </div>
+        <div>
+          <div class="price">From ₦15,000</div>
+          <button type="button" class="btn-whatsapp" onclick="orderOnWhatsApp('Personalized Bobo Balloon')">Order on WhatsApp</button>
+        </div>
+      </article>
+
+      <!-- Card 4: Luxury Treat Box -->
+      <article class="card">
+        <div>
+          <img src="images/party-kit.jpg" alt="Surprise Party Decor & Treat Kit" class="card-img">
+          <span class="card-tag">Curated Hamper</span>
+          <h3>Luxury Surprise Treat Box</h3>
+          <p>A keepsake gift box packed with chocolates, snacks, wine or sparkling juice, mini flowers, and a heartfelt handwritten card.</p>
+        </div>
+        <div>
+          <div class="price">From ₦10,000</div>
+          <button type="button" class="btn-whatsapp" onclick="orderOnWhatsApp('Luxury Surprise Treat Box')">Order on WhatsApp</button>
+        </div>
+      </article>
+    </div>
+
+    <section class="order-section" id="custom-order">
+      <h2 class="section-title">Build a Custom Surprise Order</h2>
+      <p class="section-subtitle">Fill in your preferences below and send your exact request directly to our WhatsApp.</p>
+
+      <form onsubmit="sendCustomOrder(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="custName">Your Name</label>
+            <input type="text" id="custName" placeholder="e.g. Zainab" required>
+          </div>
+
+          <div class="form-group">
+            <label for="giftType">Gift Package</label>
+            <select id="giftType">
+              <option value="Luxury Money Bouquet">Luxury Money Bouquet</option>
+              <option value="Satin & Fresh Flower Bouquet">Satin & Fresh Flower Bouquet</option>
+              <option value="Personalized Bobo Balloon">Personalized Bobo Balloon</option>
+              <option value="Luxury Surprise Treat Box">Luxury Surprise Treat Box</option>
+              <option value="Full Combo (Bouquet + Balloon + Box)">Full Combo (Bouquet + Balloon + Box)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="colorTheme">Preferred Color Theme</label>
+            <input type="text" id="colorTheme" placeholder="e.g. Blush Pink & Gold, Red & Black">
+          </div>
+
+          <div class="form-group">
+            <label for="deliveryDate">Delivery / Pickup Date</label>
+            <input type="date" id="deliveryDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="deliveryLocation">Delivery Area</label>
+            <input type="text" id="deliveryLocation" placeholder="e.g. Surulere Lagos, Panseke Abeokuta" required>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Estimated Budget (₦)</label>
+            <input type="text" id="budget" placeholder="e.g. ₦30,000">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="customNote">Celebrant's Name, Card Message or Special Requests</label>
+            <textarea id="customNote" rows="3" placeholder="Write what should go on the balloon/card, or specific snacks/notes you want included..."></textarea>
+          </div>
+
+          <div class="form-group full-width">
+            <button type="submit" class="btn-whatsapp">Send Custom Order to WhatsApp</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobi's Craft & Gift Hub • Same-Day & Scheduled Surprise Deliveries</p>
+  </footer>
+
+  <script>
+    function orderOnWhatsApp(packageName) {
+      const phoneNumber = "2349060402783";
+      const message = `Hello Tobi's Craft & Gift Hub! I would like to order the *${packageName}*. Please share available options and delivery details.`;
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    function sendCustomOrder(event) {
+      event.preventDefault();
+      const phoneNumber = "2349060402783";
+      const name = document.getElementById("custName").value.trim();
+      const gift = document.getElementById("giftType").value;
+      const theme = document.getElementById("colorTheme").value.trim() || "Vendor's choice";
+      const date = document.getElementById("deliveryDate").value;
+      const location = document.getElementById("deliveryLocation").value.trim();
+      const budget = document.getElementById("budget").value.trim() || "Flexible";
+      const note = document.getElementById("customNote").value.trim() || "None";
+
+      const message =
+        `Hello Tobi's Craft & Gift Hub! I'd like to place a custom surprise order:\n\n` +
+        `*Name:* ${name}\n` +
+        `*Package:* ${gift}\n` +
+        `*Color Theme:* ${theme}\n` +
+        `*Date:* ${date}\n` +
+        `*Location:* ${location}\n` +
+        `*Budget:* ${budget}\n` +
+        `*Card/Balloon Note:* ${note}`;
+
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
